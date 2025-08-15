@@ -63,8 +63,8 @@ const ContactPage = () => {
         </p>
        
         <p style={styles.contactInfo}>
-          📧 soumilich3@gmail.com<br />
-          📞 +9382043580<br />
+          📧 soumilich30@gmail.com<br />
+          📞 +9382043581<br />
           📍 Ghatal,Paschim Medinipur,721212
         </p>
         
